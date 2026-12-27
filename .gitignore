@@ -1,0 +1,8 @@
+# Python-generated files
+src/__pycache__/
+*.py[oc]
+build/
+
+.python-version
+.env
+uv.lock
