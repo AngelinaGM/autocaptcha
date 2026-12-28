@@ -9,7 +9,7 @@ def captcha_resolution(payload: dict[str, any]):
     load_dotenv()
     client = OpenAI()
 
-    user_message = "Describe what is shown in all images. Analyze each image separately. Return the results for image with description equals " + payload["task"]
+    user_message = "Describe what is shown in all images. Analyze each image separately. Don't change id for the image. Return the results for image with description equals " + payload["task"]
 
     content = [
         {
